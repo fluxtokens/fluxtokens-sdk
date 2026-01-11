@@ -1,0 +1,65 @@
+{
+  "name": "fluxtokens",
+  "version": "1.0.0",
+  "description": "Official FluxTokens API SDK - Access GPT-4.1, Gemini 2.5 and more at 30% lower cost",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "fluxtokens",
+    "openai",
+    "gpt",
+    "gpt-4",
+    "gemini",
+    "llm",
+    "ai",
+    "api",
+    "sdk",
+    "chat",
+    "completions",
+    "typescript"
+  ],
+  "author": "FluxTokens <support@fluxtokens.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fluxtokens/fluxtokens-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fluxtokens/fluxtokens-sdk/issues"
+  },
+  "homepage": "https://fluxtokens.io",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
